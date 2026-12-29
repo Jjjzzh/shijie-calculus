@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+ <meta name="color-scheme" content="light dark">
+ <meta name="theme-color" content="#f7f8fc" id="theme-color">
+ <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; font-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+ <title>拾阶 · 高等微积分</title>
+ <link rel="icon" href="@@APPICON@@">
+ <style>@@STYLES@@</style>
+</head>
+<body>
+ <div id="root">
+  <div style="max-width:460px;margin:15vh auto;text-align:center;padding:24px"><img style="margin:0 auto 14px" width="62" height="62" src="@@APPICON@@" alt=""><h1>拾阶微积分</h1><p>正在打开本地题库…</p><noscript>本软件需要 JavaScript，请用浏览器打开此 HTML 文件。</noscript></div>
+ </div>
+ <div id="layer"></div>
+ <div id="toast" role="status" aria-live="polite"></div>
+ <input type="file" id="restoreFile" accept=".json,application/json" hidden>
+ <script type="application/json" id="questions">@@QUESTIONS@@</script>
+ <script type="application/json" id="figures">@@FIGURES@@</script>
+ <!-- KaTeX
+@@LICENSE@@
+ -->
+ <script>@@KATEX@@</script>
+ <script>
+ 'use strict';
+ const ICON_SRC="@@APPICON@@", HERO_SRC="@@HERO@@";
+ @@CODE@@
+ </script>
+</body></html>

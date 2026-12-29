@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.apk binary
+*.png binary
+*.sqlite3 binary
+*.html -text
+*.svg -text
+*.json -text
+微积分复习/拾阶微积分.html linguist-generated=true
+微积分复习/源码/katex/** linguist-vendored=true
+微积分复习/源码/figures.json linguist-generated=true
+微积分复习/源码/questions.json linguist-generated=true
+题库/** linguist-documentation=true
+*.svg -whitespace

@@ -3,21 +3,15 @@
   <img src="docs/assets/cover.png" width="100%" alt="拾阶微积分 · 186 道习题、768 步解析、32 张配图">
 </picture>
 
-<p align="center"><strong>高等微积分 · 2026 秋</strong>　｜　离线刷题、分步推导、错题复习</p>
+<p align="center"><strong>高等微积分 · 2026 秋</strong> ｜ 离线刷题</p>
 
 <p align="center">
-  <a href="https://github.com/Jjjzzh/shijie-calculus/releases/latest/download/Shijie-Calculus.apk"><img src="docs/assets/get-android.png" width="139" alt="下载安卓版 APK"></a>&nbsp;
-  <a href="https://github.com/Jjjzzh/shijie-calculus/releases/latest/download/Shijie-Calculus.html"><img src="docs/assets/get-html.png" width="139" alt="下载离线网页 HTML"></a>&nbsp;
-  <a href="https://github.com/Jjjzzh/shijie-calculus/releases/latest/download/Shijie-Calculus-Bundle.zip"><img src="docs/assets/get-bundle.png" width="139" alt="下载完整复习包 ZIP"></a>&nbsp;
-  <a href="https://github.com/Jjjzzh/shijie-calculus/releases/latest/download/Shijie-Calculus-Markdown.zip"><img src="docs/assets/get-markdown.png" width="139" alt="下载 Markdown 题库"></a>
+  <a href="https://github.com/Jjjzzh/shijie-calculus/releases/latest/download/Shijie-Calculus.apk"><img src="docs/assets/get-android.png" width="120" alt="下载安卓版 APK"></a>&nbsp;&nbsp;<a href="https://github.com/Jjjzzh/shijie-calculus/releases/latest/download/Shijie-Calculus.html"><img src="docs/assets/get-html.png" width="120" alt="下载离线网页 HTML"></a>
+  <a href="https://github.com/Jjjzzh/shijie-calculus/releases/latest/download/Shijie-Calculus-Bundle.zip"><img src="docs/assets/get-bundle.png" width="120" alt="下载完整复习包 ZIP"></a>&nbsp;&nbsp;<a href="https://github.com/Jjjzzh/shijie-calculus/releases/latest/download/Shijie-Calculus-Markdown.zip"><img src="docs/assets/get-markdown.png" width="120" alt="下载 Markdown 题库"></a>
 </p>
 
 <p align="center">
-  <a href="题库/高等微积分-2026秋/README.md">章节目录</a>　·　
-  <a href="题库/高等微积分-2026秋/全册详解.md">全册详解</a>　·　
-  <a href="题库/高等微积分-2026秋/知识点索引.md">知识点索引</a>　·　
-  <a href="微积分复习/使用说明.md">使用说明</a>　·　
-  <a href="https://github.com/Jjjzzh/shijie-calculus/releases/latest">版本下载</a>
+  <a href="题库/高等微积分-2026秋/README.md" title="按章节浏览题库">目录</a> · <a href="题库/高等微积分-2026秋/全册详解.md" title="阅读全册详解">详解</a> · <a href="题库/高等微积分-2026秋/知识点索引.md" title="知识点索引">知识点</a> · <a href="微积分复习/使用说明.md" title="使用说明">指南</a> · <a href="https://github.com/Jjjzzh/shijie-calculus/releases/latest" title="查看最新版和下载文件">版本</a>
 </p>
 
 <img src="docs/assets/showcase.png" width="100%" alt="电脑端的二重积分解题页和手机端的深色学习首页，进度为演示数据">
